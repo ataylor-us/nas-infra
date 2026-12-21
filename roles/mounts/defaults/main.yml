@@ -4,7 +4,7 @@ packages:
   - cifs-utils
 aur_packages:
   - name: autofs
-    commit: 91a18cf3d4bf2be79c4b82eb54194b6b406899f5
+    commit: 31cf6aa29ca20c3541566c65a0749ae5a250457d
 enabled_services:
   - autofs
 autofs_mounts: []
